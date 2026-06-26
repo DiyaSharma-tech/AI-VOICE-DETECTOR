@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Dataset audio can become very large. Keep folder placeholders tracked.
+dataset/**/*.wav
+dataset/**/*.mp3
+dataset/**/*.flac
+dataset/**/*.m4a
+dataset/**/*.ogg
+!dataset/**/.gitkeep
+
+# Trained artifacts are generated outputs.
+models/*
+!models/.gitkeep
+backend/models/*
+!backend/models/.gitkeep
+
+notebooks/.ipynb_checkpoints/
+
